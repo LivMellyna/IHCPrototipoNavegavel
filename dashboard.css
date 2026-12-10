@@ -1,0 +1,209 @@
+/* 1. RESET GLOBAL (Garante funcionamento mesmo se abrir sem o global.css) */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+body {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('img/arvores02.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-color: #0b1a0b;
+
+    /* Mantém o menu flutuante no topo e o container do dashboard abaixo dele */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
+    padding: 0 20px 50px 20px;
+}
+
+/* 2. CONTAINER PRINCIPAL DO DASHBOARD */
+.containerDashboard {
+    background-color: #ffffff;
+    width: 100%;
+    max-width: 1050px;
+    border-radius: 13px;
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.35);
+    overflow: hidden;
+}
+
+.cabecalhoVerde {
+    background-color: rgb(11, 90, 11);
+    color: white;
+    padding: 20px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.cabecalhoVerde h1 {
+    font-size: 1.65rem;
+}
+
+.areaConteudo {
+    padding: 30px;
+}
+
+/* 3. TÍTULO E BARRA DE PESQUISA */
+.cabecalhoVagas {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+    gap: 12px;
+}
+
+.cabecalhoVagas h2 {
+    color: #333333;
+    font-size: 1.3rem;
+}
+
+.etiquetaCompativel {
+    background-color: #eaf3ec;
+    color: #1a6b30;
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+.barraPesquisa {
+    display: grid;
+    grid-template-columns: 3fr 1fr;
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+.barraPesquisa input,
+.barraPesquisa select {
+    padding: 12px;
+    border: 1px solid #cccccc;
+    border-radius: 6px;
+    font-size: 0.95rem;
+    background-color: #ffffff;
+    outline: none;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.barraPesquisa input:focus,
+.barraPesquisa select:focus {
+    border-color: rgb(11, 90, 11);
+    box-shadow: 0 0 0 3px rgba(11, 90, 11, 0.15);
+}
+
+/* 4. CARTÕES DE VAGA */
+.cartaoVaga {
+    border: 1px solid #e2e8f0;
+    border-left: 4px solid #1a6b30;
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 20px;
+    background-color: #ffffff;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+/* Elevação sutil ao passar o mouse sobre a vaga */
+.cartaoVaga:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.08);
+}
+
+.cartaoCabecalho {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 15px;
+    margin-bottom: 12px;
+}
+
+.cartaoCabecalho h3 {
+    color: #1a6b30;
+    font-size: 1.15rem;
+}
+
+.bolsa {
+    background-color: #f0fdf4;
+    color: #1a6b30;
+    border: 1px solid #bbf7d0;
+    padding: 5px 10px;
+    border-radius: 6px;
+    font-size: 0.85rem;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+.descricao {
+    color: #555555;
+    font-size: 0.95rem;
+    line-height: 1.5;
+    margin-bottom: 15px;
+}
+
+.cartaoDetalhes {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+    font-size: 0.85rem;
+    color: #6b6a6a;
+    margin-bottom: 20px;
+}
+
+/* 5. BOTÕES DE AÇÃO */
+.botoesAcao {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.btnPrimario {
+    background-color: rgb(11, 90, 11);
+    color: white;
+    padding: 10px 20px;
+    font-size: 0.95rem;
+    border: none;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.btnPrimario:hover {
+    background-color: rgb(15, 115, 15);
+    transform: translateY(-2px);
+}
+
+.btnSecundario {
+    background-color: #ffffff;
+    color: #0b6e26;
+    padding: 10px 18px;
+    font-size: 0.95rem;
+    border: 1px solid #297a1d;
+    border-radius: 6px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.btnSecundario:hover {
+    background-color: #eaf3ec;
+}
+
+/* 6. RESPONSIVIDADE PARA TELAS MENORES */
+@media (max-width: 700px) {
+    .barraPesquisa {
+        grid-template-columns: 1fr;
+    }
+
+    .cabecalhoVerde,
+    .cabecalhoVagas,
+    .cartaoCabecalho {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}

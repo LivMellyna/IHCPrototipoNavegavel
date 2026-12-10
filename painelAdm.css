@@ -1,0 +1,290 @@
+/* 1. RESET GLOBAL */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+body {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('img/arvores02.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-color: #0b1a0b;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
+    padding: 0 20px 50px 20px;
+}
+
+/* 2. CONTAINER PRINCIPAL */
+.containerAdmin {
+    background-color: #ffffff;
+    width: 100%;
+    max-width: 1000px;
+    border-radius: 13px;
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.35);
+    overflow: hidden;
+}
+
+/* Cabeçalho Azul Institucional */
+.cabecalhoBlue {
+    background-color: #0d47a1;
+    color: white;
+    padding: 18px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.cabecalhoBlue h1 {
+    font-size: 1.6rem;
+}
+
+.gestor {
+    font-size: 0.85rem;
+    background-color: rgba(255, 255, 255, 0.12);
+    border: 1px solid rgba(255, 255, 255, 0.5);
+    padding: 4px 10px;
+    border-radius: 6px;
+    color: #ffffff;
+}
+
+/* 3. ÁREA DO FORMULÁRIO */
+.areaFormulario {
+    padding: 32px;
+}
+
+.titulo {
+    color: #1a6b30;
+    margin-bottom: 25px;
+    font-size: 1.3rem;
+}
+
+.linhaDupla {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    margin-bottom: 20px;
+    width: 100%;
+}
+
+.linhaUnica {
+    margin-bottom: 20px;
+}
+
+.campo {
+    display: flex;
+    flex-direction: column;
+}
+
+.campo label {
+    font-size: 0.88rem;
+    font-weight: bold;
+    color: #333333;
+    margin-bottom: 6px;
+}
+
+.campo input,
+.campo textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #cccccc;
+    border-radius: 6px;
+    font-size: 0.95rem;
+    outline: none;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.campo textarea {
+    resize: vertical;
+    min-height: 90px;
+}
+
+.campo input:focus,
+.campo textarea:focus {
+    border-color: #0d47a1;
+    box-shadow: 0 0 0 3px rgba(13, 71, 161, 0.15);
+}
+
+.input-ficheiro {
+    padding: 9px !important;
+    background-color: #f9f9f9;
+    cursor: pointer;
+}
+
+/* 4. SEÇÃO DE TRIAGEM */
+.secaoTriagem {
+    border: none;
+    margin-top: 25px;
+    margin-bottom: 30px;
+}
+
+.secaoTriagem legend {
+    font-size: 0.9rem;
+    font-weight: bold;
+    color: #333333;
+    margin-bottom: 10px;
+}
+
+.gradeTriagem {
+    background-color: #f8f9fa;
+    padding: 20px;
+    border-radius: 8px;
+    border: 1px solid #e2e8f0;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+.itemCheckbox {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 8px;
+}
+
+.itemCheckbox label {
+    font-size: 0.9rem;
+    font-weight: 500;
+    color: #444444;
+    cursor: pointer;
+}
+
+/* 5. BOTÕES DE AÇÃO */
+.botoesAcao {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.btnAzul {
+    background-color: #0d47a1;
+    color: white;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 6px;
+    font-weight: bold;
+    font-size: 0.95rem;
+    cursor: pointer;
+    transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.btnAzul:hover {
+    background-color: #083375;
+    transform: translateY(-2px);
+}
+
+.btnCancel {
+    background-color: #ffffff;
+    color: #0d47a1;
+    padding: 12px 24px;
+    font-size: 0.95rem;
+    font-weight: 600;
+    border: 1px solid #0d47a1;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.btnCancel:hover {
+    background-color: #eef4fc;
+}
+
+/* 6. TABELA DE EDITAIS PUBLICADOS */
+.areaLista {
+    margin-top: 45px;
+    padding-top: 30px;
+    border-top: 1px solid #e0e0e0;
+}
+
+.tituloTabela {
+    color: #1a6b30;
+    font-size: 1.25rem;
+    margin-bottom: 20px;
+}
+
+.tabelaResponsiva {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.tabelaVagas {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+    font-size: 0.95rem;
+    color: #444444;
+}
+
+.tabelaVagas thead {
+    background-color: #f8f9fa;
+}
+
+.tabelaVagas th {
+    color: #1a6b30;
+    font-weight: bold;
+    padding: 14px 16px;
+    border-bottom: 2px solid #e0e0e0;
+}
+
+.tabelaVagas td {
+    padding: 14px 16px;
+    border-bottom: 1px solid #eeeeee;
+    vertical-align: middle;
+}
+
+.tabelaVagas tbody tr:hover {
+    background-color: #fafafa;
+}
+
+.tituloVaga {
+    color: #222222;
+    font-weight: 500;
+}
+
+.statusAtiva {
+    background-color: #e3f2fd;
+    color: #0d47a1;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    display: inline-block;
+    font-weight: bold;
+}
+
+.btnEditar {
+    background-color: #ffffff;
+    color: #1a6b30;
+    border: 1px solid #1a6b30;
+    padding: 6px 16px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 0.85rem;
+    font-weight: bold;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.btnEditar:hover {
+    background-color: #1a6b30;
+    color: #ffffff;
+}
+
+/* 7. RESPONSIVIDADE */
+@media (max-width: 650px) {
+
+    .linhaDupla,
+    .gradeTriagem {
+        grid-template-columns: 1fr;
+    }
+
+    .cabecalhoBlue {
+        flex-direction: column;
+        gap: 8px;
+        text-align: center;
+    }
+}

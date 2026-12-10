@@ -1,0 +1,129 @@
+/* 1. RESET GLOBAL */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+body {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('img/arvores.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-color: #0b1a0b;
+
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* 2. MENU FLUTUANTE (.menuBeta e .abaBeta) */
+
+/* 3. ÁREA E CARTÃO DE LOGIN */
+.areaLogin {
+    flex-grow: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px 16px;
+}
+
+.cartaoLogin {
+    background-color: #ffffff;
+    width: 100%;
+    max-width: 430px;
+    border-radius: 13px;
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.35);
+    overflow: hidden;
+}
+
+.cabecalho {
+    background-color: rgb(11, 90, 11);
+    color: white;
+    text-align: center;
+    padding: 18px 15px;
+}
+
+.corpoCartao {
+    padding: 32px 36px;
+    text-align: center;
+}
+
+.corpoCartao h3 {
+    color: rgb(4, 109, 4);
+    margin-bottom: 5px;
+    font-size: 1.25rem;
+}
+
+.subtitulo {
+    color: #666666;
+    font-size: 0.90rem;
+    margin-bottom: 24px;
+}
+
+/* 4. CAMPOS DE PREENCHIMENTO E BOTÕES */
+.grupoInput {
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+    margin-bottom: 16px;
+}
+
+.grupoInput label {
+    font-size: 0.85rem;
+    font-weight: bold;
+    margin-bottom: 6px;
+    color: #272626;
+}
+
+.grupoInput input,
+.grupoInput select {
+    padding: 10px 12px;
+    border: 1px solid #cccccc;
+    border-radius: 6px;
+    font-size: 0.95rem;
+    outline: none;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.grupoInput input:focus,
+.grupoInput select:focus {
+    border-color: rgb(11, 90, 11);
+    box-shadow: 0 0 0 3px rgba(11, 90, 11, 0.15);
+}
+
+.btnEntrar {
+    width: 100%;
+    background-color: rgb(11, 90, 11);
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 6px;
+    font-size: 0.95rem;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 8px;
+    transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.btnEntrar:hover {
+    background-color: rgb(15, 115, 15);
+    transform: translateY(-2px);
+}
+
+.primeiroAces {
+    color: rgb(5, 83, 5);
+    display: inline-block;
+    margin-top: 16px;
+    font-size: 0.9rem;
+    font-weight: bold;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.primeiroAces:hover {
+    color: rgb(15, 115, 15);
+    text-decoration: underline;
+}

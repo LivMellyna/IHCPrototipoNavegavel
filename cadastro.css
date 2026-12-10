@@ -1,0 +1,233 @@
+/* 1. RESET GLOBAL */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+body {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.55)), url('img/arvores.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-color: #0b1a0b;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
+    padding: 0 20px 40px 20px;
+    /* Espaço nas laterais e no rodapé da página */
+}
+
+
+/* 3. CARTÃO DE CADASTRO */
+.containerCadastro {
+    background-color: #ffffff;
+    width: 100%;
+    max-width: 900px;
+    border-radius: 13px;
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.35);
+    overflow: hidden;
+}
+
+.cabecalho {
+    background-color: rgb(11, 90, 11);
+    color: white;
+    padding: 18px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.cabecalho h1 {
+    font-size: 1.4rem;
+    font-weight: 600;
+}
+
+.etiqueta {
+    font-size: 0.85rem;
+    background-color: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.7);
+    padding: 4px 10px;
+    border-radius: 6px;
+}
+
+/* 4. ÁREA INTERNA DO FORMULÁRIO */
+.areaForm {
+    padding: 32px;
+}
+
+.areaForm h2 {
+    color: #1a6b30;
+    margin-bottom: 25px;
+    font-size: 1.4rem;
+}
+
+.linhaDupla {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    margin-bottom: 20px;
+    width: 100%;
+}
+
+.campo {
+    display: flex;
+    flex-direction: column;
+}
+
+.campo label {
+    font-size: 0.85rem;
+    font-weight: bold;
+    color: #333333;
+    margin-bottom: 6px;
+}
+
+.campo input::placeholder {
+    color: #a0a0a0;
+    opacity: 1;
+}
+
+.campo input,
+.campo select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #cccccc;
+    border-radius: 6px;
+    font-size: 0.95rem;
+    background-color: #ffffff;
+    outline: none;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.campo input:focus,
+.campo select:focus {
+    border-color: rgb(11, 90, 11);
+    box-shadow: 0 0 0 3px rgba(11, 90, 11, 0.15);
+}
+
+/* 5. ÁREA DE UPLOAD (CURRÍCULO) */
+.linhaUnica {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 25px;
+    width: 100%;
+}
+
+.linhaUnica label {
+    font-size: 0.9rem;
+    font-weight: bold;
+    color: #333333;
+    margin-bottom: 8px;
+}
+
+.linhaUnica input[type="file"] {
+    padding: 13px;
+    border: 2px dashed #1a6b30;
+    border-radius: 6px;
+    background-color: #f9f9f9;
+    cursor: pointer;
+    font-size: 0.9rem;
+    color: #444444;
+    transition: background-color 0.2s ease;
+}
+
+.linhaUnica input[type="file"]:hover {
+    background-color: #eaf3ec;
+}
+
+.textoTamanho {
+    font-size: 0.8rem;
+    color: #777777;
+    margin-top: 6px;
+}
+
+/* 6. ÁREAS DE INTERESSE E BOTÕES */
+.secaoInteresses {
+    border: none;
+    margin-top: 25px;
+    margin-bottom: 30px;
+}
+
+.secaoInteresses legend {
+    font-size: 0.9rem;
+    font-weight: bold;
+    color: #333333;
+    margin-bottom: 10px;
+}
+
+.gradeDeOpcoes {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    background-color: #f5f8f8;
+    padding: 20px;
+    border-radius: 8px;
+    border: 1px solid #e2e8f0;
+}
+
+.gradeDeOpcoes label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 0.9rem;
+    color: #444444;
+    cursor: pointer;
+}
+
+.botoesAcao {
+    display: flex;
+    gap: 15px;
+}
+
+.btnSalvar {
+    background-color: rgb(11, 90, 11);
+    color: white;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 6px;
+    font-size: 0.95rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.btnSalvar:hover {
+    background-color: rgb(15, 115, 15);
+    transform: translateY(-2px);
+}
+
+.btnCancelar {
+    background-color: #ffffff;
+    color: #555555;
+    padding: 12px 24px;
+    border: 1px solid #cccccc;
+    border-radius: 6px;
+    font-size: 0.95rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.btnCancelar:hover {
+    background-color: #f3f4f6;
+    color: #222222;
+}
+
+/* 7. RESPONSIVIDADE PARA TELAS MENORES */
+@media (max-width: 650px) {
+
+    .linhaDupla,
+    .gradeDeOpcoes {
+        grid-template-columns: 1fr;
+    }
+
+    .cabecalho {
+        flex-direction: column;
+        gap: 8px;
+        text-align: center;
+    }
+}
