@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Painel Administrativo</title>
+    <link rel="stylesheet" href="global.css">
+    <link rel="stylesheet" href="painelAdm.css">
+</head>
+
+<body>
+    <!-- Menu Beta Superior -->
+    <nav class="menu">
+        <a href="autentica.html" class="abaBeta"> Autenticação e Login</a>
+        <a href="cadastro.html" class="abaBeta"> Cadastro do Estudante</a>
+        <a href="dashboardDis.html" class="abaBeta"> Dashboard do Discente</a>
+        <a href="painelAdm.html" class="abaBeta ativa"> Painel Administrador</a>
+    </nav>
+    <div class="containerAdmin">
+
+        <!--CABEÇALHO-->
+        <header class="cabecalhoBlue">
+            <h1>Painel Administrativo</h1>
+            <span class="gestor">Diretoria de Extensão</span>
+        </header>
+
+        <main class="areaFormulario">
+            <h2 class="titulo">Publicar Novo Edital de Vaga / Extensão</h2>
+
+            <form id="formVaga">
+
+                <div class="linhaDupla">
+                    <div class="campo">
+                        <label for="titulo">Título da Oportunidade</label>
+                        <input type="text" id="titulo" placeholder="Ex.: Estágio em Redes e Infraestrutura" required>
+                    </div>
+                    <div class="campo">
+                        <label for="orgao">Órgão / Empresa Ofertante</label>
+                        <input type="text" id="orgao" placeholder="Ex.: Coordenação de TI - IFPA">
+                    </div>
+                </div>
+
+                <div class="linhaUnica campo">
+                    <label for="descricao">Descrição das Atividades</label>
+                    <textarea id="descricao" rows="4"
+                        placeholder="Detalhamento das responsabilidades do estagiário..."></textarea>
+                </div>
+
+                <div class="linhaDupla">
+                    <div class="campo">
+                        <label for="cargaHoraria">Carga Horária Semanal (Horas)</label>
+                        <input type="number" id="cargaHoraria" placeholder="20" required>
+                    </div>
+                    <div class="campo">
+                        <label for="bolsa">Valor da Bolsa Mensal (R$)</label>
+                        <input type="number" step="0.01" id="bolsa" placeholder="800.00" required>
+                    </div>
+
+                    <!--DATA E EDITAL-->
+                    <div class="campo">
+                        <label for="prazo">Prazo Limite de Inscrição</label>
+                        <input type="date" id="prazo" required>
+                    </div>
+                    <div class="campo">
+                        <label for="edital">Anexar Edital Completo (PDF)</label>
+                        <input type="file" id="edital" accept=".pdf" class="input-ficheiro" required>
+                    </div>
+                </div>
+
+                <fieldset class="secaoTriagem">
+                    <legend>Áreas Requeridas para o Algoritmo de Triagem</legend>
+                    <div class="gradeTriagem">
+                        <div class="itemCheckbox">
+                            <input type="checkbox" id="areaFront" value="frontend">
+                            <label for="areaFront">Desenvolvimento Web (Front-end)</label>
+                        </div>
+                        <div class="itemCheckbox">
+                            <input type="checkbox" id="areaBack" value="backend">
+                            <label for="areaBack">Desenvolvimento Web (Back-end)</label>
+                        </div>
+                        <div class="itemCheckbox">
+                            <input type="checkbox" id="areaBD" value="bd">
+                            <label for="areaBD">Banco de Dados</label>
+                        </div>
+                        <div class="itemCheckbox">
+                            <input type="checkbox" id="areaRedes" value="redes">
+                            <label for="areaRedes">Redes e Suporte Técnico</label>
+                        </div>
+                    </div>
+                </fieldset>
+
+                <div class="botoesAcao">
+                    <button type="submit" class="btnAzul">Cadastrar e Publicar Vaga</button>
+                    <button type="reset" class="btnCancel">Cancelar e Limpar</button>
+                </div>
+            </form>
+
+            <section class="areaLista">
+
+                <h2 class="tituloVerde tituloTabela">Editais Publicados e Vagas Ativas</h2>
+
+                <div class="tabelaResponsiva">
+                    <table class="tabelaVagas">
+
+                        <!--CABEÇALHO-->
+                        <thead>
+                            <tr>
+                                <th>Título da Vaga</th>
+                                <th>Prazo</th>
+                                <th>Candidatos</th>
+                                <th>Status</th>
+                                <th>Ações</th>
+                            </tr>
+                        </thead>
+
+                        <!-- Corpo da Tabela-->
+                        <tbody>
+                            <tr>
+                                <td class="tituloVaga">Estágio em Desenvolvimento Web & Banco de Dados</td>
+                                <td>30/09/2026</td>
+                                <td>12 Inscritos</td>
+                                <td><span class="statusAtiva">Ativa</span></td>
+                                <td><button type="button" class="btnEditar">Editar</button></td>
+                            </tr>
+
+                            <tr>
+                                <td class="tituloVaga">Bolsista de Extensão - Suporte a Sistemas</td>
+                                <td>15/10/2026</td>
+                                <td>8 Inscritos</td>
+                                <td><span class="statusAtiva">Ativa</span></td>
+                                <td><button type="button" class="btnEditar">Editar</button></td>
+                            </tr>
+                        </tbody>
+
+                    </table>
+                </div>
+
+            </section>
+
+        </main>
+    </div>
+</body>
+
+</html>

@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale= 1.0">
+    <title>Corelink Login</title>
+    <link rel="stylesheet" href="global.css">
+    <link rel="stylesheet" href="autentica.css">
+</head>
+
+<body>
+
+    <nav class="menu">
+        <a href="autentica.html" class="abaBeta ativa"> Autenticação e Login</a>
+        <a href="cadastro.html" class="abaBeta"> Cadastro do Estudante</a>
+        <a href="dashboardDis.html" class="abaBeta"> Dashboard do Discente</a>
+        <a href="painelAdm.html" class="abaBeta"> Painel Administrador</a>
+    </nav>
+    <main class="areaLogin">
+        <div class="cartaoLogin">
+
+            <div class="cabecalho">
+                <h2>CORELINK | IFPA</h2>
+            </div>
+
+            <div class="corpoCartao">
+                <h3>Acessar o Site</h3>
+                <p class="subtitulo">Gerenciamento de Estágios e Oferecimento de Vagas</p>
+
+                <form id="formLogin">
+                    <div class="grupoInput">
+                        <label for="email">E-mail</label>
+                        <input type="email" id="email" placeholder="user@gmail.com" required>
+                    </div>
+
+
+                    <div class="grupoInput">
+                        <label for="senha">Senha</label>
+                        <input type="password" id="senha" required>
+                    </div>
+
+                    <div class="grupoInput">
+                        <label for="perfil">Você é: </label>
+                        <select id="perfil" required>
+                            <option selected disabled value="">Selecione</option>
+                            <option value="estudante">Estudante / Discente</option>
+                            <option value="admin">Administrador</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="btnEntrar">Entrar</button>
+                </form>
+
+                <a href="cadastro.html" class="primeiroAces"> Primeiro acesso? Cadastre-se aqui</a>
+            </div>
+        </div>
+    </main>
+
+    <script src="autentica.js"></script>
+</body>
+
+</html>

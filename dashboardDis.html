@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Encontre sua Vaga | Corelink</title>
+    <link rel="stylesheet" href="global.css">
+    <link rel="stylesheet" href="dashboard.css">
+</head>
+
+<body>
+    <!-- Menu Superior Flutuante (mantido .menuBeta para bater com o global.css) -->
+    <nav class="menu">
+        <a href="autentica.html" class="abaBeta"> Autenticação e Login</a>
+        <a href="cadastro.html" class="abaBeta"> Cadastro do Estudante</a>
+        <a href="dashboardDis.html" class="abaBeta ativa"> Dashboard do Discente</a>
+        <a href="painelAdm.html" class="abaBeta"> Painel Administrador</a>
+    </nav>
+
+    <div class="containerDashboard">
+
+        <header class="cabecalhoVerde">
+            <h1>Suas Oportunidades</h1>
+        </header>
+
+        <main class="areaConteudo">
+            <!-- TÍTULO E CONTADOR DE VAGAS -->
+            <div class="cabecalhoVagas">
+                <h2>Vagas Recomendadas para o seu Perfil</h2>
+                <span class="etiquetaCompativel">2 Vagas Compatíveis</span>
+            </div>
+
+            <!-- BARRA DE PESQUISA E FILTRO -->
+            <div class="barraPesquisa">
+                <input type="text" placeholder="Buscar vaga por título ou tecnologia...">
+                <select>
+                    <option value="">Todas as Áreas</option>
+                    <option value="backend">Back-end</option>
+                    <option value="frontend">Front-end</option>
+                </select>
+            </div>
+
+            <div class="listaVagas">
+
+                <!-- Cartão de Vaga 1 -->
+                <article class="cartaoVaga">
+                    <div class="cartaoCabecalho">
+                        <h3>Estágio em Desenvolvimento Web &amp; Banco de Dados</h3>
+                        <span class="bolsa">Bolsa: R$ 800,00 / mês</span>
+                    </div>
+
+                    <p class="descricao">
+                        Suporte no desenvolvimento de rotinas de Back-end em Java/Python e manutenção
+                        de esquemas relacionais MySQL na Diretoria de Tecnologia.
+                    </p>
+
+                    <div class="cartaoDetalhes">
+                        <span>20 horas semanais</span>
+                        <span>Inscrições até: 30/09/2026</span>
+                        <span>Local: IFPA Campus Belém (Bloco A)</span>
+                    </div>
+
+                    <div class="botoesAcao">
+                        <button type="button" class="btnPrimario">Candidatar-se à Vaga</button>
+                        <button type="button" class="btnSecundario">Baixar Edital (PDF)</button>
+                    </div>
+                </article>
+
+                <!-- Cartão de Vaga 2 -->
+                <article class="cartaoVaga">
+                    <div class="cartaoCabecalho">
+                        <h3>Bolsa de Extensão - Suporte e Sistemas Acadêmicos</h3>
+                        <span class="bolsa">Bolsa: R$ 700,00 / mês</span>
+                    </div>
+
+                    <p class="descricao">
+                        Atendimento a usuários institucionais e auxílio na documentação de requisitos e
+                        testes de software de projetos de extensão.
+                    </p>
+
+                    <div class="cartaoDetalhes">
+                        <span>20 horas semanais</span>
+                        <span>Inscrições até: 15/10/2026</span>
+                        <span>Local: Diretoria de Extensão</span>
+                    </div>
+
+                    <div class="botoesAcao">
+                        <button type="button" class="btnPrimario">Candidatar-se à Vaga</button>
+                        <button type="button" class="btnSecundario">Baixar Edital (PDF)</button>
+                    </div>
+                </article>
+
+            </div>
+        </main>
+    </div>
+    <script src="dashboard.js"></script>
+</body>
+
+</html>

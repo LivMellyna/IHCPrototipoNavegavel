@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro</title>
+    <link rel="stylesheet" href="global.css">
+    <link rel="stylesheet" href="cadastro.css">
+</head>
+
+<body>
+    <!-- Menu Beta Superior -->
+    <nav class="menu">
+        <a href="autentica.html" class="abaBeta"> Autenticação e Login</a>
+        <a href="cadastro.html" class="abaBeta ativa"> Cadastro do Estudante</a>
+        <a href="dashboardDis.html" class="abaBeta"> Dashboard do Discente</a>
+        <a href="painelAdm.html" class="abaBeta"> Painel Administrador</a>
+    </nav>
+    <div class="containerCadastro">
+        <header class="cabecalho">
+            <h1>Cadastre-se no IFEstágios!</h1>
+            <span class="etiqueta">Corelink | IFPA</span>
+        </header>
+
+        <main class="areaForm">
+            <h2>Criação de Perfil para Cadastro</h2>
+
+            <form id="formAluno">
+
+                <div class="linhaDupla">
+                    <div class="campo">
+                        <label for="nome">Nome Completo</label>
+                        <input type="text" id="nome" placeholder="Discente" required>
+                    </div>
+                    <div class="campo">
+                        <label for="matricula">Matrícula IFPA</label>
+                        <input type="text" id="matricula" placeholder="Ex: 20262002700" required>
+                    </div>
+                    <div class="campo">
+                        <label for="email">E-mail para Contato</label>
+                        <input type="email" id="email" placeholder="aluno@gmail.com" required>
+                    </div>
+                    <div class="campo">
+                        <label for="telefone">Telefone / WhatsApp</label>
+                        <input type="tel" id="telefone" placeholder="(91) 9XXXX-XXXX" maxlength="17" minlength="14"
+                            required>
+                    </div>
+                </div>
+
+                <div class="linhaDupla">
+                    <div class="campo">
+                        <label for="nivel">Nível de ensino</label>
+                        <select id="nivel" required>
+                            <option selected disabled value="">Selecione</option>
+                            <option value="medio">Técnico Integrado (Médio)</option>
+                            <option value="subsequente">Técnico Subsequente</option>
+                            <option value="graduacao">Graduação</option>
+                        </select>
+                    </div>
+
+                    <div class="campo">
+                        <label for="curso">Curso em que está Matriculado</label>
+                        <input list="listaCursos" id="curso" name="curso" placeholder="Digite ou selecione o curso">
+                        <datalist id="listaCursos">
+                            <option value="Técnico em Desenvolvimento de Sistemas (INTEGRADO)"></option>
+                            <option value="Técnico em Eletrônica (INTEGRADO)"></option>
+                            <option value="Técnico em Eletrotécnica (INTEGRADO)"></option>
+                            <option value="Técnico em Telecomunicações (INTEGRADO)"></option>
+                            <option value="Técnico em Eletrônica (SUBSEQUENTE)"></option>
+                            <option value="Técnico em Eletrotécnica (SUBSEQUENTE)"></option>
+                            <option value="Técnico em Telecomunicações (SUBSEQUENTE)"></option>
+                            <option value="Análise e Desenvolvimento de Sistemas (TECNOLOGO)"></option>
+                            <option value="Engenharia Elétrica (GRADUAÇÃO)"></option>
+                        </datalist>
+                    </div>
+                </div>
+
+                <div class="linhaUnica">
+                    <label for="curriculo">Currículo Atualizado (Apenas Formato PDF)</label>
+                    <input type="file" id="curriculo" name="curriculo" accept=".pdf" required>
+                    <span id="avisoTamanho" class="textoTamanho">Tamanho máximo permitido: 5 MB.</span>
+                </div>
+
+                <!--SEÇÃO DA AREA DE INTERESSES-->
+                <fieldset class="secaoInteresses">
+                    <legend>Áreas de Interesse (Para Triagem Automática de Vagas)</legend>
+                    <div class="gradeDeOpcoes">
+                        <label><input type="checkbox" name="interesse" value="frontend"> Desenvolvimento Web
+                            (Front-end)</label>
+                        <label><input type="checkbox" name="interesse" value="backend"> Desenvolvimento Web
+                            (Back-end)</label>
+                        <label><input type="checkbox" name="interesse" value="bancodeDados"> Banco de Dados e
+                            SQL</label>
+                        <label><input type="checkbox" name="interesse" value="redes"> Rede de Computadores</label>
+                        <label><input type="checkbox" name="interesse" value="design"> Design de Interfaces
+                            (UI/UX)</label>
+                        <label><input type="checkbox" name="interesse" value="mobile"> Desenvolvimento Mobile</label>
+                    </div>
+                </fieldset>
+
+                <!--BOTAO DE -FINALIZAR-->
+                <div class="botoesAcao">
+                    <button id="btnConfirmar" class="btnSalvar" type="submit">Finalizar e Salvar Perfil</button>
+                    <button type="reset" class="btnCancelar">Cancelar</button>
+                </div>
+
+            </form>
+
+        </main>
+    </div>
+
+    <script src="cadastro.js"></script>
+</body>
+
+</html>
